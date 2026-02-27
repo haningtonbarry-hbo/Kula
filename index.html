@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bestie Surprise 😂</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 15px;
+            width: 80%;
+            max-width: 500px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 10px;
+            background: #ff6f61;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff3b2e;
+        }
+
+        #output {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>😂 Welcome Bestie 😂</h1>
+
+    <div class="box">
+        <h2>Click for a Funny Joke</h2>
+        <button onclick="showJoke()">Tell Me a Joke</button>
+        <p id="joke"></p>
+    </div>
+
+    <div class="box">
+        <h2>Answer These Questions 😏</h2>
+        <button onclick="answer('You are officially the drama president 👑')">Who is the most dramatic?</button>
+        <button onclick="answer('You eat like WiFi — always connected to food 📶')">Who eats the most?</button>
+        <button onclick="answer('You sleep like a hibernating bear 🐻')">Who sleeps the most?</button>
+        <button onclick="answer('You laugh like a broken engine 😂')">Who laughs the loudest?</button>
+        <button onclick="answer('You are the CEO of lateness ⏰')">Who is always late?</button>
+        <button onclick="answer('You are the human Google 😎')">Who knows everything?</button>
+        <button onclick="answer('You cry over movies too much 🎬')">Who cries the most?</button>
+        <button onclick="answer('You are the selfie minister 🤳')">Who takes most selfies?</button>
+        <button onclick="answer('You are the master of bad decisions 💀')">Who makes bad decisions?</button>
+        <button onclick="answer('You are my favorite human ❤️')">Who is my favorite person?</button>
+
+        <p id="output"></p>
+    </div>
+
+    <script>
+        const jokes = [
+            "Why don’t skeletons fight each other? They don’t have the guts 😂",
+            "Why did you bring a ladder to school? Because you wanted higher education 😭",
+            "Why are you always calm? Because you have zero responsibilities 💀",
+            "Why don’t we ever get lost? Because you never know where you're going 😭",
+            "Why are you single? Because the world isn’t ready 😌",
+            "You don’t need GPS… you need common sense 😂",
+            "You don’t snore… you start a concert 🎤",
+            "Your cooking is so good… even smoke comes out to see 😭",
+            "You don’t run… you charge like low battery 🔋",
+            "You’re not short… you’re concentrated awesome 😎"
+        ];
+
+        function showJoke() {
+            let random = Math.floor(Math.random() * jokes.length);
+            document.getElementById("joke").innerText = jokes[random];
+        }
+
+        function answer(text) {
+            document.getElementById("output").innerText = text;
+        }
+    </script>
+
+</body>
+</html>
